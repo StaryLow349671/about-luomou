@@ -26,7 +26,7 @@
 
 ## 🛠 核心技能
 
-- **语言**：Python（主力）；{{其他语言，如 C / JavaScript，按实际补充}}
+- **语言**：Python（主力）
 - **科学计算**：RK4 自实现、分岔图 / 庞加莱截面 / Lyapunov 指数（Benettin 变分方程法）、NumPy 向量化、Matplotlib
 - **办公与教学自动化**：python-pptx、Word 原生公式（OMML）、openpyxl、WPS COM 自动化
 - **工程与协作**：Git / GitHub、多 Agent 任务编排、Windows 环境排坑（编码 / 路径 / 权限）
